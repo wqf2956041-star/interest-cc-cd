@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interest - プレミアムインティメートライフスタイル製品</title>
+<meta name="description" content="プレミアムインティメートライフスタイル製品 - 中国の自社工場から直送。最高品質、卸売価格、世界発送。インティメート製品の大手メーカーです">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#1a0a1e 0%,#2d1b36 50%,#1f0f2a 100%);
+  color:#f0e6f0;min-height:100vh}
+.container{max-width:1200px;margin:0 auto;padding:20px}
+.top-bar{display:flex;justify-content:space-between;align-items:center;
+  padding:15px 0;border-bottom:1px solid rgba(180,140,200,0.2);margin-bottom:30px}
+.logo{font-size:24px;font-weight:600;background:linear-gradient(135deg,#d4a0e8,#f0b4d8);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:1px}
+.lang-switch{display:flex;flex-wrap:wrap;gap:6px}
+.lang-btn{background:rgba(180,140,200,0.15);color:#d0b0e0;padding:6px 12px;
+  border-radius:20px;text-decoration:none;font-size:12px;transition:all 0.3s}
+.lang-btn:hover{background:rgba(180,140,200,0.3);color:#fff}
+.lang-btn.active{background:linear-gradient(135deg,#d4a0e8,#f0b4d8);color:#1a0a1e;font-weight:600}
+.hero{text-align:center;padding:40px 0 30px}
+.hero h1{font-size:36px;font-weight:300;margin-bottom:12px;
+  background:linear-gradient(135deg,#e8c0f0,#f0b4d8,#d4a0e8);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#b090c0;font-size:16px;line-height:1.6;max-width:600px;margin:0 auto}
+.hero .factory-badge{display:inline-block;background:rgba(180,140,200,0.15);
+  border:1px solid rgba(180,140,200,0.3);border-radius:30px;padding:8px 24px;
+  margin-top:16px;font-size:14px;color:#d0b0e0}
+.buy-flow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin:30px 0}
+.buy-card{background:rgba(180,140,200,0.08);border:1px solid rgba(180,140,200,0.15);
+  border-radius:16px;padding:24px;text-align:center}
+.buy-card h3{font-size:18px;margin-bottom:8px;color:#e8c0f0}
+.buy-card .price{font-size:32px;font-weight:300;margin:10px 0;
+  background:linear-gradient(135deg,#d4a0e8,#f0b4d8);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.buy-card p{color:#b090c0;font-size:13px;line-height:1.5;margin-bottom:12px}
+.buy-card .btn{display:inline-block;background:linear-gradient(135deg,#d4a0e8,#f0b4d8);
+  color:#1a0a1e;padding:10px 28px;border-radius:25px;text-decoration:none;
+  font-weight:600;font-size:14px;transition:opacity 0.3s}
+.buy-card .btn:hover{opacity:0.85}
+.usdt-info{margin-top:8px;font-size:11px;color:#806890}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;justify-content:center}
+.filter-btn{background:rgba(180,140,200,0.1);border:1px solid rgba(180,140,200,0.2);
+  color:#d0b0e0;padding:8px 18px;border-radius:20px;cursor:pointer;font-size:13px;transition:all 0.3s}
+.filter-btn:hover,.filter-btn.active{background:rgba(180,140,200,0.25);border-color:#d4a0e8;color:#fff}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.product-card{background:rgba(180,140,200,0.06);border:1px solid rgba(180,140,200,0.12);
+  border-radius:16px;overflow:hidden;transition:all 0.3s}
+.product-card:hover{border-color:rgba(180,140,200,0.3);transform:translateY(-2px);
+  box-shadow:0 8px 24px rgba(180,140,200,0.1)}
+.product-card img{width:100%;height:300px;object-fit:cover;display:block}
+.product-info{padding:16px}
+.product-info h3{font-size:15px;font-weight:400;margin-bottom:4px;color:#f0e6f0}
+.product-info .price{font-size:18px;color:#e8c0f0;font-weight:300}
+.product-info .sku{font-size:11px;color:#806890;margin-top:4px}
+.product-info .btn-buy{display:inline-block;margin-top:10px;
+  background:rgba(180,140,200,0.15);border:1px solid rgba(180,140,200,0.25);
+  color:#d0b0e0;padding:6px 16px;border-radius:15px;text-decoration:none;font-size:12px;transition:all 0.3s}
+.product-info .btn-buy:hover{background:rgba(180,140,200,0.3);color:#fff}
+.contact-bar{text-align:center;padding:30px 0;margin-top:20px;
+  border-top:1px solid rgba(180,140,200,0.15)}
+.contact-bar a{color:#e8c0f0;text-decoration:none}
+.contact-bar p{color:#806890;font-size:13px;margin-top:6px}
+.footer{text-align:center;padding:20px;color:#604870;font-size:12px}
+.language-section{margin:30px 0}
+.language-section h2{font-size:20px;font-weight:300;margin-bottom:16px;color:#e8c0f0}
+.lang-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.lang-item{background:rgba(180,140,200,0.08);border:1px solid rgba(180,140,200,0.15);
+  border-radius:12px;padding:14px;text-align:center;transition:all 0.3s}
+.lang-item:hover{background:rgba(180,140,200,0.15);border-color:#d4a0e8}
+.lang-item a{color:#d0b0e0;text-decoration:none;font-size:14px}
+.lang-item .lang-code{font-size:11px;color:#806890;margin-top:4px}
+@media(max-width:768px){.top-bar{flex-direction:column;gap:12px}
+  .buy-flow{grid-template-columns:1fr}.hero h1{font-size:28px}
+  .product-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="top-bar">
+    <div class="logo">✦ Interest</div>
+    <div class="lang-switch">
+      <a href="/" class="lang-btn ">🇬🇧 English</a><a href="/zh/" class="lang-btn ">🇨🇳 中文</a><a href="/hi/" class="lang-btn ">🇮🇳 हिन्दी</a><a href="/es/" class="lang-btn ">🇪🇸 Español</a><a href="/fr/" class="lang-btn ">🇫🇷 Français</a><a href="/ar/" class="lang-btn ">🇸🇦 العربية</a><a href="/pt/" class="lang-btn ">🇧🇷 Português</a><a href="/ru/" class="lang-btn ">🇷🇺 Русский</a><a href="/ja/" class="lang-btn active">🇯🇵 日本語</a><a href="/ko/" class="lang-btn ">🇰🇷 한국어</a>
+    </div>
+  </div>
+  
+  <div class="hero">
+    <h1>Interest</h1>
+    <p>中国の自社工場から直送。最高品質、卸売価格、世界発送。2015年より世界中のお客様にインティメート製品を提供する大手メーカーです。</p>
+    <div class="factory-badge">🏭 中国工場直送 | 2026年からの品質 | 世界発送</div>
+  </div>
+  
+  <!-- Buy Flow Section -->
+  <div class="buy-flow">
+    <div class="buy-card">
+      <h3>样品（单件）</h3>
+      <div class="price">$29.99 – $49.99</div>
+      <p>适合个人使用。单价较高，但订单满$100免运费。</p>
+      <a href="https://t.me/token_1_com" class="btn" target="_blank">订购样品</a>
+    </div>
+    <div class="buy-card">
+      <h3>批发（最低起订量50件）</h3>
+      <div class="price">$8.99 – $18.99/unit</div>
+      <p>最适合零售店。批量定价，品质保证。可混批搭配。</p>
+      <a href="https://t.me/token_1_com" class="btn" target="_blank">咨询批发</a>
+    </div>
+    <div class="buy-card">
+      <h3>OEM/ODMカスタム</h3>
+      <div class="price">定制价格</div>
+      <p>您的设计，我们生产。我们从打样到包装全程负责。</p>
+      <a href="https://t.me/token_1_com" class="btn" target="_blank">立即定制</a>
+    </div>
+  </div>
+  <div style="text-align:center;margin:-12px 0 20px;font-size:13px;color:#806890">付款：USDT（ERC20/TRC20）• 50%定金，50%发货前付清</div>
+  
+  <!-- Order Steps -->
+  <div class="buy-flow">
+    <div class="buy-card"><p style="font-size:14px;line-height:2.2">在Telegram上联系我们<br>选择产品及数量<br>支付50%定金（USDT）</p></div>
+    <div class="buy-card"><p style="font-size:14px;line-height:2.2">我们生产（7-15天）<br>照片和视频确认</p></div>
+    <div class="buy-card"><p style="font-size:14px;line-height:2.2">支付剩余50%<br>我们全球配送</p></div>
+  </div>
+  
+  <!-- Product Grid -->
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterProducts('all')">全部</button>
+    <button class="filter-btn" onclick="filterProducts('lingerie')">内衣</button>
+    <button class="filter-btn" onclick="filterProducts('bondage')">束缚</button>
+    <button class="filter-btn" onclick="filterProducts('new')">新品上市</button>
+  </div>
+  
+  <!-- New Arrivals Section -->
+  <h2 style="font-size:20px;font-weight:300;margin-bottom:16px;color:#e8c0f0">🎯 新品上架</h2>
+  <div class="product-grid" style="margin-bottom:40px">
+    
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/media_9d9dffbe-fc59-4e6a-884e-e23fd5541cf8_800x.jpg" alt="Velvet Blindfold Mask" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Velvet Blindfold Mask</h3>
+    <div class="price">$14.99</div>
+    <div class="sku">SKU: blindfold-mask-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_de1180e1-9c03-4fc0-83c8-6f92a723dab9_800x.jpg" alt="Feather Body Tickler" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Feather Body Tickler</h3>
+    <div class="price">$16.99</div>
+    <div class="sku">SKU: feather-tickler-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_aff3e6b8-61ec-40af-bf8f-8e00759e34bd_800x.jpg" alt="Faux Fur Adjustable Cuffs" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Faux Fur Adjustable Cuffs</h3>
+    <div class="price">$24.99</div>
+    <div class="sku">SKU: adjustable-cuffs-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/67d1828eb42e168449659616876d308c_800x.jpg" alt="Gold Body Chain" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Gold Body Chain</h3>
+    <div class="price">$21.99</div>
+    <div class="sku">SKU: body-chain-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+  </div>
+  
+  <h2 style="font-size:20px;font-weight:300;margin-bottom:16px;color:#e8c0f0">✨ 精选产品</h2>
+  <div class="product-grid" id="productGrid">
+    
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_cd3e70dc-7311-41c0-b659-e01eb3479ab6_800x.jpg" alt="Electric Pink Halter Dress" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Electric Pink Halter Dress</h3>
+    <div class="price">$44.99</div>
+    <div class="sku">SKU: electric-pink-halter-dress | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/media_f971c5c1-62aa-4711-ac64-a021fd3e19b7_800x.jpg" alt="Le Désir Black Fishnet Bodystocking" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Le Désir Black Fishnet Bodystocking</h3>
+    <div class="price">$29.99</div>
+    <div class="sku">SKU: fishnet-bodystocking | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_aff3e6b8-61ec-40af-bf8f-8e00759e34bd_800x.jpg" alt="Sex & Mischief Lace Up Garters" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Sex & Mischief Lace Up Garters</h3>
+    <div class="price">$24.99</div>
+    <div class="sku">SKU: lace-up-garters | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_d0308e52-faa1-4329-b755-bd1e398002fc_800x.jpg" alt="Pink Pussycat Black Babydoll & G-String" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Pink Pussycat Black Babydoll & G-String</h3>
+    <div class="price">$34.99</div>
+    <div class="sku">SKU: babydoll-set | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_92464f8b-0fcc-4289-b237-b3c4c9729917_800x.jpg" alt="S&M Peaches 'n CreaMe Pearl Garters" loading="lazy">
+  <div class="product-info">
+    <h3>👙 S&M Peaches 'n CreaMe Pearl Garters</h3>
+    <div class="price">$22.99</div>
+    <div class="sku">SKU: pearl-garters | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/67d1828eb42e168449659616876d308c_800x.jpg" alt="Le Désir Black Strappy Halter Top" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Le Désir Black Strappy Halter Top</h3>
+    <div class="price">$32.99</div>
+    <div class="sku">SKU: strappy-halter-top | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/media_9d9dffbe-fc59-4e6a-884e-e23fd5541cf8_800x.jpg" alt="First Time Fetish Nipple Teasers" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 First Time Fetish Nipple Teasers</h3>
+    <div class="price">$14.99</div>
+    <div class="sku">SKU: nipple-teasers | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_de1180e1-9c03-4fc0-83c8-6f92a723dab9_800x.jpg" alt="Le Désir Blue Combo Lace Bodystocking" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Le Désir Blue Combo Lace Bodystocking</h3>
+    <div class="price">$34.99</div>
+    <div class="sku">SKU: lace-bodystocking | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_e7f1f365-0010-49fa-886f-9e68cb7fcd30_800x.jpg" alt="Pink Pussycat Floral Burgundy Bustier" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Pink Pussycat Floral Burgundy Bustier</h3>
+    <div class="price">$39.99</div>
+    <div class="sku">SKU: burgundy-bustier | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_f4761832-9bd1-4037-a517-f5cddb02918b_800x.jpg" alt="Net Temptation Set" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Net Temptation Set</h3>
+    <div class="price">$28.99</div>
+    <div class="sku">SKU: net-temptation-set | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_e7f1f365-0010-49fa-886f-9e68cb7fcd30_800x.jpg" alt="Lace Bra & Panty Set" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Lace Bra & Panty Set</h3>
+    <div class="price">$34.99</div>
+    <div class="sku">SKU: lace-bra-set-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_d0308e52-faa1-4329-b755-bd1e398002fc_800x.jpg" alt="Sheer Mesh Chemise" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Sheer Mesh Chemise</h3>
+    <div class="price">$26.99</div>
+    <div class="sku">SKU: sheer-chemise-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_cd3e70dc-7311-41c0-b659-e01eb3479ab6_800x.jpg" alt="Open Cup Lace Bra" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Open Cup Lace Bra</h3>
+    <div class="price">$29.99</div>
+    <div class="sku">SKU: open-cup-bra-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_92464f8b-0fcc-4289-b237-b3c4c9729917_800x.jpg" alt="Wide Suspender Belt" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Wide Suspender Belt</h3>
+    <div class="price">$22.99</div>
+    <div class="sku">SKU: suspender-belt-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_f4761832-9bd1-4037-a517-f5cddb02918b_800x.jpg" alt="Crotchless Lace Panty" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Crotchless Lace Panty</h3>
+    <div class="price">$18.99</div>
+    <div class="sku">SKU: crotchless-panty-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/media_9d9dffbe-fc59-4e6a-884e-e23fd5541cf8_800x.jpg" alt="Silk Bondage Rope Set" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Silk Bondage Rope Set</h3>
+    <div class="price">$19.99</div>
+    <div class="sku">SKU: bondage-rope-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/media_9d9dffbe-fc59-4e6a-884e-e23fd5541cf8_800x.jpg" alt="Velvet Blindfold Mask" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Velvet Blindfold Mask</h3>
+    <div class="price">$14.99</div>
+    <div class="sku">SKU: blindfold-mask-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_de1180e1-9c03-4fc0-83c8-6f92a723dab9_800x.jpg" alt="Feather Body Tickler" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Feather Body Tickler</h3>
+    <div class="price">$16.99</div>
+    <div class="sku">SKU: feather-tickler-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_aff3e6b8-61ec-40af-bf8f-8e00759e34bd_800x.jpg" alt="Faux Fur Adjustable Cuffs" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Faux Fur Adjustable Cuffs</h3>
+    <div class="price">$24.99</div>
+    <div class="sku">SKU: adjustable-cuffs-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/67d1828eb42e168449659616876d308c_800x.jpg" alt="Gold Body Chain" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Gold Body Chain</h3>
+    <div class="price">$21.99</div>
+    <div class="sku">SKU: body-chain-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_e7f1f365-0010-49fa-886f-9e68cb7fcd30_800x.jpg" alt="Lace Bra & Panty Set" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Lace Bra & Panty Set</h3>
+    <div class="price">$34.99</div>
+    <div class="sku">SKU: lace-bra-set-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_d0308e52-faa1-4329-b755-bd1e398002fc_800x.jpg" alt="Sheer Mesh Chemise" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Sheer Mesh Chemise</h3>
+    <div class="price">$26.99</div>
+    <div class="sku">SKU: sheer-chemise-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_cd3e70dc-7311-41c0-b659-e01eb3479ab6_800x.jpg" alt="Open Cup Lace Bra" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Open Cup Lace Bra</h3>
+    <div class="price">$29.99</div>
+    <div class="sku">SKU: open-cup-bra-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_92464f8b-0fcc-4289-b237-b3c4c9729917_800x.jpg" alt="Wide Suspender Belt" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Wide Suspender Belt</h3>
+    <div class="price">$22.99</div>
+    <div class="sku">SKU: suspender-belt-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_f4761832-9bd1-4037-a517-f5cddb02918b_800x.jpg" alt="Crotchless Lace Panty" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Crotchless Lace Panty</h3>
+    <div class="price">$18.99</div>
+    <div class="sku">SKU: crotchless-panty-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/media_9d9dffbe-fc59-4e6a-884e-e23fd5541cf8_800x.jpg" alt="Silk Bondage Rope Set" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Silk Bondage Rope Set</h3>
+    <div class="price">$19.99</div>
+    <div class="sku">SKU: bondage-rope-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/media_9d9dffbe-fc59-4e6a-884e-e23fd5541cf8_800x.jpg" alt="Velvet Blindfold Mask" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Velvet Blindfold Mask</h3>
+    <div class="price">$14.99</div>
+    <div class="sku">SKU: blindfold-mask-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_de1180e1-9c03-4fc0-83c8-6f92a723dab9_800x.jpg" alt="Feather Body Tickler" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Feather Body Tickler</h3>
+    <div class="price">$16.99</div>
+    <div class="sku">SKU: feather-tickler-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="bondage">
+  <img src="https://www.pinkcherry.ca/cdn/shop/files/media_aff3e6b8-61ec-40af-bf8f-8e00759e34bd_800x.jpg" alt="Faux Fur Adjustable Cuffs" loading="lazy">
+  <div class="product-info">
+    <h3>🖤 Faux Fur Adjustable Cuffs</h3>
+    <div class="price">$24.99</div>
+    <div class="sku">SKU: adjustable-cuffs-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+<div class="product-card" data-category="lingerie">
+  <img src="https://www.pinkcherry.ca/cdn/shop/products/67d1828eb42e168449659616876d308c_800x.jpg" alt="Gold Body Chain" loading="lazy">
+  <div class="product-info">
+    <h3>👙 Gold Body Chain</h3>
+    <div class="price">$21.99</div>
+    <div class="sku">SKU: body-chain-20260522 | MOQ: 50 pcs</div>
+    <a href="https://t.me/token_1_com" class="btn-buy" target="_blank">📦 Inquire</a>
+  </div>
+</div>
+  </div>
+  
+  <!-- Factory Info -->
+  <div style="margin:40px 0;padding:30px;background:rgba(180,140,200,0.05);border-radius:16px;border:1px solid rgba(180,140,200,0.12)">
+    <h2 style="font-size:22px;font-weight:300;margin-bottom:16px;color:#e8c0f0">🏭 关于我们的工厂</h2>
+    <p style="color:#b090c0;line-height:1.8;font-size:14px">位于中国广东。拥有10年以上制造经验。5000㎡厂房，200多名熟练工人。我们专注于使用安全材料生产私密产品。所有产品通过SGS质量检测。欢迎OEM/ODM订单——您的品牌，我们的品质。</p>
+  </div>
+  
+  <!-- Contact / Wholesale -->
+  <div style="margin:40px 0;padding:30px;text-align:center;background:rgba(180,140,200,0.08);border-radius:16px;border:1px solid rgba(180,140,200,0.15)">
+    <h2 style="font-size:20px;font-weight:300;margin-bottom:16px;color:#e8c0f0">💬 联系我们</h2>
+    <p style="color:#b090c0;font-size:14px;margin-bottom:16px">联系：在Telegram上联系@token_1_com进行订单和批发咨询</p>
+    <a href="https://t.me/token_1_com" class="btn" style="display:inline-block;background:linear-gradient(135deg,#d4a0e8,#f0b4d8);color:#1a0a1e;padding:12px 32px;border-radius:25px;text-decoration:none;font-weight:600;font-size:15px" target="_blank">联系@token_1_com</a>
+  </div>
+  
+  <!-- Language Links -->
+  <div class="language-section">
+    <h2>其他语言版本的Interest</h2>
+    <div class="lang-grid">
+      <div class="lang-item"><a href="/">🇬🇧 English</a><div class="lang-code">en</div></div><div class="lang-item"><a href="/zh/">🇨🇳 中文</a><div class="lang-code">zh</div></div><div class="lang-item"><a href="/hi/">🇮🇳 हिन्दी</a><div class="lang-code">hi</div></div><div class="lang-item"><a href="/es/">🇪🇸 Español</a><div class="lang-code">es</div></div><div class="lang-item"><a href="/fr/">🇫🇷 Français</a><div class="lang-code">fr</div></div><div class="lang-item"><a href="/ar/">🇸🇦 العربية</a><div class="lang-code">ar</div></div><div class="lang-item"><a href="/pt/">🇧🇷 Português</a><div class="lang-code">pt</div></div><div class="lang-item"><a href="/ru/">🇷🇺 Русский</a><div class="lang-code">ru</div></div><div class="lang-item"><a href="/ja/">🇯🇵 日本語</a><div class="lang-code">ja</div></div><div class="lang-item"><a href="/ko/">🇰🇷 한국어</a><div class="lang-code">ko</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <p>直接来自中国制造商。保留所有权利。</p>
+  <p>お問い合わせ: Telegramで@token_1_comまでご注文・卸売りのお問い合わせ</p>
+  <p style="margin-top:4px;">GoatCounter stats: <a href="https://escherstats.goatcounter.com/" style="color:#604870">View</a></p>
+</div>
+
+<script>
+function filterProducts(category){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  event.target.classList.add('active');
+  document.querySelectorAll('.product-card').forEach(c=>{
+    if(category==='all'){c.style.display='block';return}
+    const cat=c.getAttribute('data-category');
+    const isNew=cat==='lingerie'||cat==='vibrators';
+    c.style.display=(category==='new'?isNew:cat===category)?'block':'none'
+  })
+}
+</script>
+<script data-goatcounter="https://escherstats.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
